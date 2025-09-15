@@ -1,0 +1,10 @@
+# Core libraries
+langchain>=0.0.240             # for memory types, chains, summaries etc.
+qdrant-client>=1.15.1          # vector store client :contentReference[oaicite:0]{index=0}
+
+# For embeddings (if using real ones later)
+openai>=0.27.0                 # only if you plan to use OpenAI LLM or embeddings
+
+# Utilities
+sentence-transformers>=2.2.0   # optional, for embed models outside OpenAI
+python-dotenv>=0.21.0          # to load environment variables from .env
